@@ -1,0 +1,257 @@
+{
+  "live_spruce_log": {
+    "summary": {
+      "ru": "Живое еловое бревно — материал для получения живых еловых досок и создания живого верстака.",
+      "en": "Live Spruce Logs are a material used to make Live Spruce Planks and create a Live Crafting Table."
+    },
+    "obtaining": {
+      "ru": "Выпадает из саженца тайги.",
+      "en": "Dropped by the Taiga Sapling."
+    },
+    "usage": {
+      "ru": "Бревно можно установить как строительный блок или обтесать топором. Чтобы получить живой верстак, бросьте живое еловое бревно на установленный обычный верстак.",
+      "en": "Place the log as a building block or strip it with an axe. To create a Live Crafting Table, drop a Live Spruce Log onto a placed Crafting Table."
+    },
+    "related": [
+      "live_spruce_stripped",
+      "live_spruce_planks",
+      "live_crafting_table"
+    ]
+  },
+  "live_spruce_stripped": {
+    "summary": {
+      "ru": "Обтёсанное живое еловое бревно — вариант живого елового бревна без коры.",
+      "en": "Stripped Live Spruce Logs are the bark-free variant of Live Spruce Logs."
+    },
+    "obtaining": {
+      "ru": "Используйте топор на установленном живом еловом бревне.",
+      "en": "Use an axe on a placed Live Spruce Log."
+    },
+    "usage": {
+      "ru": "Подходит для строительства и переработки в живые еловые доски. Для превращения обычного верстака в живой требуется необтёсанное бревно.",
+      "en": "Use it for building or turn it into Live Spruce Planks. Creating a Live Crafting Table requires an unstripped log."
+    },
+    "related": [
+      "live_spruce_log",
+      "live_spruce_planks"
+    ]
+  },
+  "live_spruce_planks": {
+    "summary": {
+      "ru": "Живые еловые доски — строительный блок и материал для изготовления блоков из живой ели.",
+      "en": "Live Spruce Planks are a building block and a crafting material for other live spruce blocks."
+    },
+    "obtaining": {
+      "ru": "Создаются на живом верстаке из живого елового бревна или его обтёсанного варианта. Из одного бревна получается четыре блока досок.",
+      "en": "Crafted at a Live Crafting Table from a Live Spruce Log or a Stripped Live Spruce Log. One log produces four planks."
+    },
+    "usage": {
+      "ru": "Используются в строительстве и для создания ступенек, плит, забора, калитки, двери, люка, нажимной плиты и кнопки.",
+      "en": "Use them for building and for crafting stairs, slabs, fences, fence gates, doors, trapdoors, pressure plates and buttons."
+    },
+    "related": [
+      "live_spruce_log",
+      "live_spruce_stripped",
+      "live_crafting_table"
+    ]
+  },
+  "live_spruce_stairs": {
+    "summary": {
+      "ru": "Живые еловые ступеньки — строительный блок для лестниц, крыш и декоративных переходов.",
+      "en": "Live Spruce Stairs are a building block for staircases, roofs and decorative transitions."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из живых еловых досок.",
+      "en": "Crafted at a Live Crafting Table using Live Spruce Planks."
+    },
+    "usage": {
+      "ru": "Позволяют подниматься по лестнице без прыжков. Для альтернативного размещения удерживайте Shift.",
+      "en": "Use them to walk up staircases without jumping. Hold Shift for alternate placement."
+    },
+    "related": [
+      "live_spruce_planks",
+      "live_crafting_table"
+    ]
+  },
+  "live_spruce_slab": {
+    "summary": {
+      "ru": "Живая еловая плита — строительный блок высотой в половину обычного блока.",
+      "en": "Live Spruce Slabs are building blocks half the height of a full block."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из живых еловых досок.",
+      "en": "Crafted at a Live Crafting Table using Live Spruce Planks."
+    },
+    "usage": {
+      "ru": "Подходит для полов, потолков и плавных переходов высоты. Для альтернативного размещения удерживайте Shift.",
+      "en": "Use slabs for floors, ceilings and gradual changes in elevation. Hold Shift for alternate placement."
+    },
+    "related": [
+      "live_spruce_planks",
+      "live_crafting_table"
+    ]
+  },
+  "live_spruce_fence": {
+    "summary": {
+      "ru": "Живой еловый забор — блок для создания ограждений.",
+      "en": "Live Spruce Fences are blocks used to build enclosures."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из живых еловых досок и палок.",
+      "en": "Crafted at a Live Crafting Table using Live Spruce Planks and Sticks."
+    },
+    "usage": {
+      "ru": "Используется для ограждения территорий. Проход в ограждении можно оформить живой еловой калиткой.",
+      "en": "Use fences to enclose an area. Add a Live Spruce Fence Gate to create an entrance."
+    },
+    "related": [
+      "live_spruce_planks",
+      "live_crafting_table"
+    ]
+  },
+  "live_spruce_fence_gate": {
+    "summary": {
+      "ru": "Живая еловая калитка — открывающийся проход для ограждений из живой ели.",
+      "en": "Live Spruce Fence Gates provide an opening in a live spruce fence."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из живых еловых досок и палок.",
+      "en": "Crafted at a Live Crafting Table using Live Spruce Planks and Sticks."
+    },
+    "usage": {
+      "ru": "Калитку можно открывать и закрывать вручную. Подходит для входов в ограждённые участки.",
+      "en": "Open or close the gate by interacting with it. Use it as an entrance to an enclosed area."
+    },
+    "related": [
+      "live_spruce_planks",
+      "live_crafting_table"
+    ]
+  },
+  "live_spruce_door": {
+    "summary": {
+      "ru": "Живая еловая дверь — деревянная дверь из живых еловых досок.",
+      "en": "Live Spruce Doors are wooden doors made from Live Spruce Planks."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из живых еловых досок.",
+      "en": "Crafted at a Live Crafting Table using Live Spruce Planks."
+    },
+    "usage": {
+      "ru": "Открывается и закрывается вручную. Используется для дверных проёмов; для альтернативного размещения удерживайте Shift.",
+      "en": "Open and close the door by interacting with it. Use it in doorways; hold Shift for alternate placement."
+    },
+    "related": [
+      "live_spruce_planks",
+      "live_crafting_table"
+    ]
+  },
+  "live_spruce_trapdoor": {
+    "summary": {
+      "ru": "Живой еловый люк — открывающийся блок из живых еловых досок.",
+      "en": "Live Spruce Trapdoors are hinged blocks made from Live Spruce Planks."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из живых еловых досок.",
+      "en": "Crafted at a Live Crafting Table using Live Spruce Planks."
+    },
+    "usage": {
+      "ru": "Используется для закрытия небольших проёмов и в декоре. Открывается вручную; для альтернативного размещения удерживайте Shift.",
+      "en": "Use trapdoors to cover small openings or as decoration. Open them by interacting; hold Shift for alternate placement."
+    },
+    "related": [
+      "live_spruce_planks",
+      "live_crafting_table"
+    ]
+  },
+  "live_spruce_pressure_plate": {
+    "summary": {
+      "ru": "Живая еловая нажимная плита — блок для активации механизмов.",
+      "en": "Live Spruce Pressure Plates activate redstone mechanisms."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из живых еловых досок.",
+      "en": "Crafted at a Live Crafting Table using Live Spruce Planks."
+    },
+    "usage": {
+      "ru": "Активируется при нажатии и подаёт сигнал красного камня. Подходит для автоматического управления входами и другими механизмами.",
+      "en": "When pressed, it emits a redstone signal. Use it to operate entrances and other mechanisms automatically."
+    },
+    "related": [
+      "live_spruce_planks",
+      "live_crafting_table"
+    ]
+  },
+  "live_spruce_button": {
+    "summary": {
+      "ru": "Живая еловая кнопка — блок для ручной активации механизмов.",
+      "en": "Live Spruce Buttons are blocks used to activate mechanisms manually."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из живых еловых досок.",
+      "en": "Crafted at a Live Crafting Table using Live Spruce Planks."
+    },
+    "usage": {
+      "ru": "При нажатии ненадолго подаёт сигнал красного камня. Используется там, где нужен короткий сигнал.",
+      "en": "Pressing the button emits a temporary redstone signal. Use it when a short signal is needed."
+    },
+    "related": [
+      "live_spruce_planks",
+      "live_crafting_table"
+    ]
+  },
+  "live_crafting_table": {
+    "summary": {
+      "ru": "Живой верстак — рабочая станция для создания предметов и блоков Every Single Beast.",
+      "en": "The Live Crafting Table is a crafting station for Every Single Beast items and blocks."
+    },
+    "obtaining": {
+      "ru": "Установите обычный верстак и бросьте на него живое еловое бревно. Верстак превратится в живой, а брошенное бревно будет израсходовано. Обтёсанное бревно для этого не подходит.",
+      "en": "Place a Crafting Table, then drop a Live Spruce Log onto it. The table transforms into a Live Crafting Table and the dropped log is consumed. A Stripped Live Spruce Log cannot be used for this."
+    },
+    "usage": {
+      "ru": "Откройте верстак, разместите материалы в сетке 3 × 3 и заберите результат. В рецептах без формы расположение ингредиентов не важно. При закрытии верстака оставшиеся материалы выпадают рядом с ним.",
+      "en": "Open the table, arrange the ingredients in its 3 × 3 grid and take the result. In shapeless recipes, the arrangement does not matter. When the table is closed, remaining materials are dropped beside it."
+    },
+    "related": [
+      "live_spruce_log",
+      "live_spruce_planks"
+    ]
+  },
+  "copper_pumpkin": {
+    "summary": {
+      "ru": "Медная тыква — светящийся блок, который используется для призыва медного голема.",
+      "en": "The Copper Pumpkin is a light-emitting block used to summon the Copper Golem."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из вырезанной тыквы, четырёх медных слитков и четырёх единиц красной пыли.",
+      "en": "Crafted at a Live Crafting Table using a Carved Pumpkin, four Copper Ingots and four Redstone Dust."
+    },
+    "usage": {
+      "ru": "Медную тыкву можно включить сигналом красного камня. Для призыва медного голема установите медный блок, на него — медную тыкву, а сверху — громоотвод. Активируйте тыкву: конструкция исчезнет, ударит молния и появится босс.",
+      "en": "A redstone signal can light the Copper Pumpkin. To summon the Copper Golem, place a Copper Block, a Copper Pumpkin on top of it, and a Lightning Rod on top of the pumpkin. Activate the pumpkin: the structure is consumed, lightning strikes and the boss appears."
+    },
+    "related": [
+      "live_crafting_table",
+      "copper_furnace",
+      "copper_golem"
+    ]
+  },
+  "copper_furnace": {
+    "summary": {
+      "ru": "Медная печь — рабочая станция для переплавки, которая может работать без топлива во время грозы.",
+      "en": "The Copper Furnace is a smelting station that can operate without fuel during thunderstorms."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из обычной печи, погодной батарейки, четырёх медных слитков и трёх блоков гладкого камня.",
+      "en": "Crafted at a Live Crafting Table using a Furnace, a Weather Battery, four Copper Ingots and three Smooth Stone blocks."
+    },
+    "usage": {
+      "ru": "Поместите материал для переплавки в верхнюю ячейку, а топливо — в нижнюю. Во время грозы печь получает энергию от погоды и может продолжать работу без топлива. Обычного дождя для этого недостаточно.",
+      "en": "Place the material to smelt in the upper slot and fuel in the lower slot. During a thunderstorm, the furnace receives energy from the weather and can keep working without fuel. Rain alone is not enough."
+    },
+    "related": [
+      "live_crafting_table",
+      "copper_pumpkin"
+    ]
+  }
+}

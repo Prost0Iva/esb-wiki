@@ -1,0 +1,198 @@
+{
+  "frostybeak": {
+    "category": "bosses",
+    "health": 145,
+    "summary": {
+      "ru": "Знобоклюв — ледяной босс, в которого превращается костоклюв.",
+      "en": "Frostybeak is an ice boss created by transforming a Bonebeak."
+    },
+    "spawn": {
+      "ru": "Используйте заледеневшую зловещую бутылочку на костоклюве. Бутылочку можно получить с ледолога.",
+      "en": "Use an Ominous Ice Bottle on a Bonebeak. The bottle can be obtained from an Iceologer."
+    },
+    "behavior": {
+      "ru": "Атакует в ближнем бою, совершает рывки и выпускает ледяные снаряды. При снижении здоровья переходит во вторую фазу: специальные атаки становятся чаще, а рывки выбираются чаще ледяных снарядов.",
+      "en": "Uses melee attacks, dashes and ice projectiles. At low health, it enters a second phase with more frequent special attacks and a greater preference for dashes."
+    },
+    "attacks": [
+      {
+        "name": {
+          "ru": "Ближний бой",
+          "en": "Melee"
+        },
+        "rawDamage": 6
+      },
+      {
+        "name": {
+          "ru": "Рывок",
+          "en": "Dash"
+        },
+        "rawDamage": 8
+      },
+      {
+        "name": {
+          "ru": "Ледяной снаряд",
+          "en": "Ice projectile"
+        },
+        "rawDamage": 7.5
+      }
+    ],
+    "loot": [
+      {
+        "name": {
+          "ru": "Ледяной кристалл",
+          "en": "Ice Crystal"
+        },
+        "min": 1,
+        "max": 1,
+        "poolChance": 1.0,
+        "looting": false
+      },
+      {
+        "name": {
+          "ru": "Кость",
+          "en": "Bone"
+        },
+        "min": 4,
+        "max": 8,
+        "poolChance": 1.0,
+        "looting": false
+      }
+    ],
+    "related": [
+      "bonebeak",
+      "iceologer"
+    ]
+  },
+  "copper_golem": {
+    "category": "bosses",
+    "health": 175,
+    "summary": {
+      "ru": "Медный голем — босс с медными и электрическими атаками. Призванный во время грозы голем сильнее обычного.",
+      "en": "The Copper Golem is a boss with copper and electrical attacks. Summoning it during a thunderstorm produces a stronger variant."
+    },
+    "spawn": {
+      "ru": "Установите медный блок, на него — медную тыкву, а сверху — громоотвод. Включите тыкву сигналом красного камня. Конструкция будет израсходована и появится голем. Грозовой вариант определяется погодой в момент призыва; обычного дождя недостаточно.",
+      "en": "Place a Copper Block, a Copper Pumpkin above it and a Lightning Rod on top. Activate the pumpkin with a redstone signal. The structure is consumed and the golem appears. The thunderstorm variant is determined by the weather when summoned; rain alone is not enough."
+    },
+    "behavior": {
+      "ru": "Сражается в ближнем бою, бросает блоки, выпускает энергетические шары и создаёт расширяющуюся ударную волну. При снижении здоровья специальные атаки становятся чаще. Не получает урон от падения.",
+      "en": "Fights in melee, throws blocks, launches energy balls and creates an expanding shock wave. Special attacks become more frequent at low health. Takes no fall damage."
+    },
+    "attacks": [
+      {
+        "name": {
+          "ru": "Ближний бой",
+          "en": "Melee"
+        },
+        "rawDamage": 7.5
+      },
+      {
+        "name": {
+          "ru": "Брошенный блок",
+          "en": "Thrown block"
+        },
+        "rawDamage": 15
+      },
+      {
+        "name": {
+          "ru": "Энергетический шар",
+          "en": "Energy ball"
+        },
+        "rawDamage": 7.5
+      },
+      {
+        "name": {
+          "ru": "Ударная волна: первый импульс, до 1 блока",
+          "en": "Shock wave: first pulse, within 1 block"
+        },
+        "rawDamage": 15
+      },
+      {
+        "name": {
+          "ru": "Ударная волна: второй импульс, до 2 блоков",
+          "en": "Shock wave: second pulse, within 2 blocks"
+        },
+        "rawDamage": 7.5
+      },
+      {
+        "name": {
+          "ru": "Ударная волна: третий импульс, до 3 блоков",
+          "en": "Shock wave: third pulse, within 3 blocks"
+        },
+        "rawDamage": 4
+      }
+    ],
+    "loot": [
+      {
+        "name": {
+          "ru": "Погодная батарейка",
+          "en": "Weather Battery"
+        },
+        "min": 2,
+        "max": 3,
+        "poolChance": 1.0,
+        "looting": false
+      }
+    ],
+    "related": [
+      "copper_pumpkin",
+      "copper_furnace",
+      "conductivity"
+    ],
+    "variant": {
+      "name": {
+        "ru": "Грозовой вариант",
+        "en": "Thunderstorm variant"
+      },
+      "health": 225,
+      "attacks": [
+        {
+          "name": {
+            "ru": "Ближний бой",
+            "en": "Melee"
+          },
+          "rawDamage": 9
+        }
+      ],
+      "loot": [
+        {
+          "name": {
+            "ru": "Грозовой флюгер",
+            "en": "Thunderstorm Vane"
+          },
+          "min": 1,
+          "max": 1,
+          "poolChance": 0.5,
+          "looting": false
+        },
+        {
+          "name": {
+            "ru": "Кулак голема",
+            "en": "Golem's Fist"
+          },
+          "min": 1,
+          "max": 1,
+          "poolChance": 0.5,
+          "looting": false
+        },
+        {
+          "name": {
+            "ru": "Погодная батарейка",
+            "en": "Weather Battery"
+          },
+          "min": 3,
+          "max": 4,
+          "poolChance": 1.0,
+          "looting": false
+        }
+      ],
+      "note": {
+        "ru": "Здоровье — 225. Базовый урон ближнего боя — 9; урон остальных атак совпадает с обычным вариантом. Помимо погодных батареек выпадает один из двух предметов: «Грозовой флюгер» или «Кулак голема».",
+        "en": "Health is 225. Base melee damage is 9; other attacks deal the same damage as the regular variant. Alongside Weather Batteries, one of two additional items drops."
+      }
+    },
+    "armor": 10,
+    "knockbackResistance": 0.6
+  }
+}

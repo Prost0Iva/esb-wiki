@@ -1,0 +1,131 @@
+{
+  "magic_potential": {
+    "category": "mechanics",
+    "name": {
+      "ru": "Магический потенциал",
+      "en": "Magic Potential"
+    },
+    "summary": {
+      "ru": "Магический потенциал — общий запас энергии для применения магических предметов.",
+      "en": "Magic potential is a shared energy reserve used to activate magic items."
+    },
+    "sections": [
+      {
+        "id": "reserve",
+        "title": {
+          "ru": "Запас и восстановление",
+          "en": "Reserve and regeneration"
+        },
+        "text": {
+          "ru": "Максимальный запас — 1000 единиц. Потенциал восстанавливается автоматически со скоростью 20 единиц в секунду при обычной скорости игры, в том числе во время ожидания следующего применения. Полное восстановление с нуля занимает 50 секунд, если не расходовать энергию.",
+          "en": "The maximum reserve is 1,000. Potential regenerates automatically at 20 per second at normal game speed, including during the interval between uses. Refilling an empty reserve takes 50 seconds if no energy is spent."
+        }
+      },
+      {
+        "id": "activation",
+        "title": {
+          "ru": "Применение предметов",
+          "en": "Using items"
+        },
+        "text": {
+          "ru": "Для активации нужен достаточный запас потенциала и завершённое ожидание после предыдущего применения. Запас и ожидание общие для магических предметов: смена оружия не обнуляет ожидание. Гримуар расходует 95 единиц с интервалом 1,5 секунды; заряженный кулак голема — 90 единиц с интервалом 1,75 секунды. Для активации грозового флюгера требуется не менее 750 единиц.",
+          "en": "Activation requires enough potential and completion of the interval after the previous use. The reserve and waiting interval are shared across magic items: switching weapons does not reset the wait. The Grimoire consumes 95 with a 1.5-second interval; the charged Golem Fist consumes 90 with a 1.75-second interval. Activating the Storm Vane requires at least 750."
+        }
+      },
+      {
+        "id": "display",
+        "title": {
+          "ru": "Отображение",
+          "en": "Display"
+        },
+        "text": {
+          "ru": "Заполнение шкалы показывает текущий запас магического потенциала. Звёздочка на шкале показывает готовность оружия к применению: со звёздочкой ожидание завершено, без неё оружие ещё восстанавливается. Для применения также нужен достаточный запас потенциала. При полном запасе шкала скрывается.",
+          "en": "The meter’s fill shows your current magic potential reserve. The star indicates whether the weapon is ready: a star means the waiting interval has ended; without it, the weapon is still recovering. Using the weapon also requires enough potential. The meter is hidden at full reserve."
+        },
+        "figures": [
+          {
+            "src": "assets/magic_potential.gif",
+            "caption": {
+              "ru": "Без звёздочки — ожидание применения",
+              "en": "Without a star — recovering"
+            }
+          },
+          {
+            "src": "assets/magic_potential_ready.gif",
+            "caption": {
+              "ru": "Со звёздочкой — оружие готово",
+              "en": "With a star — weapon ready"
+            }
+          }
+        ]
+      }
+    ],
+    "related": [
+      "grimoire",
+      "golem_fist",
+      "storm_vane",
+      "amethyst_staff",
+      "emerald_staff",
+      "diamond_staff",
+      "icy_staff",
+      "giant_eyeblossom"
+    ]
+  },
+  "conductivity": {
+    "category": "mechanics",
+    "name": {
+      "ru": "Электропроводимость",
+      "en": "Conductivity"
+    },
+    "summary": {
+      "ru": "Электропроводимость — эффект, при котором вокруг существа появляются электрические искры и могут возникать разряды.",
+      "en": "Conductivity is an effect that surrounds a creature with electric sparks and can produce electrical discharges."
+    },
+    "sections": [
+      {
+        "id": "sources",
+        "title": {
+          "ru": "Источники эффекта",
+          "en": "Effect sources"
+        },
+        "text": {
+          "ru": "Медная стрела и удар заряженным медным мечом накладывают эффект на 5 секунд. Энергетический снаряд медного голема или заряженного кулака голема — на 15 секунд. Молния накладывает эффект на существ в пределах 5 блоков на 20 секунд. Полный надетый комплект заряженной медной брони постоянно поддерживает эффект на владельце; грозовой медный голем также поддерживает его на себе.",
+          "en": "Copper Arrows and charged Copper Sword hits apply the effect for 5 seconds. Energy projectiles from a Copper Golem or charged Golem Fist apply it for 15 seconds. Lightning applies it to creatures within 5 blocks for 20 seconds. Wearing a complete charged copper armor set continuously maintains the effect on the wearer; a thunderstorm Copper Golem also maintains it on itself."
+        }
+      },
+      {
+        "id": "discharges",
+        "title": {
+          "ru": "Разряды",
+          "en": "Discharges"
+        },
+        "text": {
+          "ru": "Существо с электропроводимостью периодически выпускает разряд в сторону ближайшего другого существа с этим эффектом в пределах 5 блоков. Интервал между попытками случаен. Разряд наносит 3 единицы базового урона и может задеть существо на своём пути, даже если у него нет электропроводимости. Сам разряд не накладывает этот эффект.",
+          "en": "A conductive creature periodically sends a discharge toward the nearest other conductive creature within 5 blocks. The interval between attempts is random. A discharge deals 3 base damage and can hit a creature in its path even if that creature is not conductive. The discharge itself does not apply conductivity."
+        }
+      },
+      {
+        "id": "protection",
+        "title": {
+          "ru": "Защита",
+          "en": "Protection"
+        },
+        "text": {
+          "ru": "Медный голем и владелец полного заряженного комплекта медной брони не получают урон от этих разрядов. Для защиты нужны все четыре заряженные части брони. Это свойство относится к разрядам электропроводимости и не означает защиту от всех атак.",
+          "en": "Copper Golems and wearers of a complete charged copper armor set take no damage from these discharges. All four charged armor pieces are required. This protection applies to conductivity discharges, not to every attack."
+        }
+      }
+    ],
+    "related": [
+      "copper_arrow",
+      "copper_sword",
+      "copper_bow",
+      "golem_fist",
+      "copper_golem",
+      "copper_helmet",
+      "copper_chestplate",
+      "copper_leggings",
+      "copper_boots"
+    ]
+  }
+}

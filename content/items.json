@@ -1,0 +1,523 @@
+{
+  "gelatin": {
+    "category": "items",
+    "summary": {
+      "ru": "Желатин — материал, который можно получить с медуз.",
+      "en": "Gelatin is a material obtained from Jellyfish."
+    },
+    "obtaining": {
+      "ru": "Выпадает с медузы: 0–1 штука, шанс получить предмет — 50%.",
+      "en": "Dropped by Jellyfish: 0–1 item, with a 50% chance of receiving an item."
+    },
+    "usage": {
+      "ru": "Используется на живом верстаке вместе с сахаром и красителем для изготовления мармеладок 16 цветов.",
+      "en": "Combine it with Sugar and a dye at a Live Crafting Table to make colored jelly candies."
+    },
+    "related": [
+      "jellyfish",
+      "live_crafting_table"
+    ]
+  },
+  "ice_crystal": {
+    "category": "items",
+    "summary": {
+      "ru": "Ледяной кристалл — материал, получаемый за победу над Знобоклювом.",
+      "en": "The Ice Crystal is a material obtained by defeating Frostybeak."
+    },
+    "obtaining": {
+      "ru": "Знобоклюв оставляет один ледяной кристалл со 100% вероятностью.",
+      "en": "Frostybeak drops one Ice Crystal with a 100% chance."
+    },
+    "usage": {
+      "ru": "Используется на живом верстаке: со щитом — для морозного щита, с черепашьим панцирем — для ледяного водолаза, с удочкой — для замороженного ловца. С изумрудным посохом создаёт ледяной посох.",
+      "en": "Used at a Live Crafting Table: with a Shield for the Frosty Shield, a Turtle Shell for the Ice Diver, or a Fishing Rod for the Frozen Catcher. Combine it with an Emerald Staff to make an Icy Staff."
+    },
+    "related": [
+      "frostybeak",
+      "live_crafting_table",
+      "frosty_shield",
+      "ice_diver",
+      "frozen_catcher",
+      "icy_staff",
+      "emerald_staff"
+    ]
+  },
+  "weather_battery": {
+    "category": "items",
+    "summary": {
+      "ru": "Погодная батарейка — материал для медного снаряжения и медной печи.",
+      "en": "The Weather Battery is a material used for copper equipment and the Copper Furnace."
+    },
+    "obtaining": {
+      "ru": "С обычного медного голема выпадает 2–3 батарейки, с грозового — 3–4. В обоих случаях шанс составляет 100%.",
+      "en": "The regular Copper Golem drops 2–3 batteries; the thunderstorm variant drops 3–4. Both have a 100% drop chance."
+    },
+    "usage": {
+      "ru": "Используется на живом верстаке для медной печи, медного лука и улучшения медного меча, кирки и брони.",
+      "en": "Used at a Live Crafting Table to make a Copper Furnace and Copper Bow, and to upgrade copper swords, pickaxes and armor."
+    },
+    "related": [
+      "copper_golem",
+      "copper_furnace",
+      "live_crafting_table",
+      "copper_sword",
+      "copper_pickaxe",
+      "copper_bow",
+      "copper_helmet",
+      "copper_chestplate",
+      "copper_leggings",
+      "copper_boots"
+    ]
+  },
+  "ominous_ice_bottle": {
+    "category": "items",
+    "summary": {
+      "ru": "Заледеневшая зловещая бутылочка — предмет для призыва Знобоклюва.",
+      "en": "The Ominous Ice Bottle is used to summon Frostybeak."
+    },
+    "obtaining": {
+      "ru": "Выпадает с ледолога: одна бутылочка со 100% вероятностью. Также встречается в бочке хижины ледолога.",
+      "en": "Dropped by an Iceologer: one bottle with a 100% chance. Also found in the loot barrel of an Iceologer Hut."
+    },
+    "usage": {
+      "ru": "Примените бутылочку на костоклюве. Она израсходуется, а костоклюв начнёт превращаться в Знобоклюва.",
+      "en": "Use the bottle on a Bonebeak. It is consumed, and the Bonebeak begins transforming into Frostybeak."
+    },
+    "related": [
+      "iceologer",
+      "bonebeak",
+      "frostybeak",
+      "iceologer_hut"
+    ]
+  },
+  "jellyfish_bucket": {
+    "category": "items",
+    "summary": {
+      "ru": "Ведро с медузой позволяет переносить медузу.",
+      "en": "A Jellyfish Bucket lets you transport a Jellyfish."
+    },
+    "obtaining": {
+      "ru": "Поймайте медузу ведром с водой.",
+      "en": "Catch a Jellyfish with a Water Bucket."
+    },
+    "usage": {
+      "ru": "Используйте ведро, чтобы выпустить медузу обратно в воду.",
+      "en": "Use the bucket to release the Jellyfish back into water."
+    },
+    "related": [
+      "jellyfish"
+    ]
+  },
+  "frosty_shield": {
+    "category": "items",
+    "summary": {
+      "ru": "Морозный щит — снаряжение, создаваемое с помощью ледяного кристалла.",
+      "en": "Frosty Shield is equipment crafted using an Ice Crystal."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из щита и одного ледяного кристалла.",
+      "en": "Crafted at a Live Crafting Table using a Shield and one Ice Crystal."
+    },
+    "usage": {
+      "ru": "Блокирует атаки и выпускает ледяной снаряд при успешном блокировании. Базовый урон снаряда — 7,5. Ремонтируется синим льдом.",
+      "en": "Blocks attacks and launches an ice projectile on a successful block. The projectile deals 7.5 base damage. Repair it with Blue Ice."
+    },
+    "durability": 472,
+    "repair": {
+      "ru": "Синий лёд",
+      "en": "Blue Ice"
+    },
+    "related": [
+      "ice_crystal",
+      "frostybeak",
+      "live_crafting_table"
+    ]
+  },
+  "ice_diver": {
+    "category": "items",
+    "summary": {
+      "ru": "Ледяной водолаз — снаряжение, создаваемое с помощью ледяного кристалла.",
+      "en": "Ice Diver is equipment crafted using an Ice Crystal."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из черепашьего панциря и одного ледяного кристалла.",
+      "en": "Crafted at a Live Crafting Table using a Turtle Shell and one Ice Crystal."
+    },
+    "usage": {
+      "ru": "Надевается на голову. Даёт 3 единицы брони и 2 единицы твёрдости брони. Пока голова находится вне воды, обновляет Подводное дыхание и Грацию дельфина до 20 секунд; после погружения оставшееся время эффектов уменьшается. Ремонтируется синим льдом.",
+      "en": "Worn on the head. Provides 3 armor and 2 armor toughness. While your head is out of water, Water Breathing and Dolphin’s Grace refresh to 20 seconds; after submerging, the remaining duration counts down. Repair it with Blue Ice."
+    },
+    "durability": 411,
+    "repair": {
+      "ru": "Синий лёд",
+      "en": "Blue Ice"
+    },
+    "related": [
+      "ice_crystal",
+      "frostybeak",
+      "live_crafting_table"
+    ],
+    "armor": 3,
+    "toughness": 2
+  },
+  "frozen_catcher": {
+    "category": "items",
+    "summary": {
+      "ru": "Замороженный ловец — снаряжение, создаваемое с помощью ледяного кристалла.",
+      "en": "Frozen Catcher is equipment crafted using an Ice Crystal."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из удочки и одного ледяного кристалла.",
+      "en": "Crafted at a Live Crafting Table using a Fishing Rod and one Ice Crystal."
+    },
+    "usage": {
+      "ru": "Используется для рыбалки. Ремонтируется синим льдом.",
+      "en": "Used for fishing. Repair it with Blue Ice."
+    },
+    "durability": 200,
+    "repair": {
+      "ru": "Синий лёд",
+      "en": "Blue Ice"
+    },
+    "related": [
+      "ice_crystal",
+      "frostybeak",
+      "live_crafting_table"
+    ]
+  },
+  "copper_sword": {
+    "category": "items",
+    "summary": {
+      "ru": "Медный меч — снаряжение ESB, усиливающееся во время грозы.",
+      "en": "The Copper Sword is ESB equipment that becomes stronger during thunderstorms."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из обычного медного меча и одной погодной батарейки.",
+      "en": "Crafted at a Live Crafting Table using a vanilla Copper Sword and one Weather Battery."
+    },
+    "usage": {
+      "ru": "Меч наносит 5,5 базового урона со скоростью атаки 1,6. В основной руке во время грозы заряжается: базовый урон повышается до 8. После окончания грозы возвращается в обычное состояние. Попадание заряженным мечом накладывает электропроводимость на 5 секунд.",
+      "en": "Deals 5.5 base damage with an attack speed of 1.6. Charges during a thunderstorm while held in the main hand, increasing base damage to 8. Returns to its regular state when the thunderstorm ends. A hit with the charged sword applies conductivity for 5 seconds."
+    },
+    "related": [
+      "weather_battery",
+      "copper_golem",
+      "live_crafting_table",
+      "copper_pickaxe",
+      "copper_bow",
+      "conductivity"
+    ],
+    "durability": 190,
+    "damage": 5.5,
+    "attackSpeed": 1.6,
+    "chargedDamage": 8
+  },
+  "copper_pickaxe": {
+    "category": "items",
+    "summary": {
+      "ru": "Медная кирка — снаряжение ESB, усиливающееся во время грозы.",
+      "en": "The Copper Pickaxe is ESB equipment that becomes stronger during thunderstorms."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из обычной медной кирки и одной погодной батарейки.",
+      "en": "Crafted at a Live Crafting Table using a vanilla Copper Pickaxe and one Weather Battery."
+    },
+    "usage": {
+      "ru": "Скорость добычи подходящих блоков — 5. Во время грозы кирка в основной руке заряжается: скорость повышается до 7, а уровень добычи соответствует алмазной кирке. После окончания грозы эти усиления исчезают.",
+      "en": "Mining speed for suitable blocks is 5. During a thunderstorm, holding it in the main hand charges it: mining speed increases to 7 and its harvest tier matches a diamond pickaxe. These bonuses end with the thunderstorm."
+    },
+    "related": [
+      "weather_battery",
+      "copper_golem",
+      "live_crafting_table",
+      "copper_sword",
+      "copper_bow"
+    ],
+    "durability": 190,
+    "damage": 3,
+    "attackSpeed": 1.2,
+    "miningSpeed": 5,
+    "chargedMiningSpeed": 7
+  },
+  "copper_bow": {
+    "category": "items",
+    "summary": {
+      "ru": "Медный лук — снаряжение ESB, усиливающееся во время грозы.",
+      "en": "The Copper Bow is ESB equipment that becomes stronger during thunderstorms."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из обычного лука, одного медного слитка и одной погодной батарейки.",
+      "en": "Crafted at a Live Crafting Table using a vanilla Bow, one Copper Ingot and one Weather Battery."
+    },
+    "usage": {
+      "ru": "Коэффициент урона стрел — 2. Во время грозы лук в любой руке заряжается: коэффициент повышается до 2,4, а выпущенные стрелы становятся медными. После окончания грозы лук возвращается в обычное состояние.",
+      "en": "The arrow damage coefficient is 2. During a thunderstorm, holding the bow in either hand charges it: the coefficient increases to 2.4 and fired arrows become copper arrows. The bow returns to its regular state when the thunderstorm ends."
+    },
+    "related": [
+      "weather_battery",
+      "copper_golem",
+      "live_crafting_table",
+      "copper_sword",
+      "copper_pickaxe",
+      "copper_arrow",
+      "conductivity"
+    ],
+    "durability": 448,
+    "arrowCoefficient": 2,
+    "chargedArrowCoefficient": 2.4,
+    "repair": {
+      "ru": "Медный слиток",
+      "en": "Copper Ingot"
+    }
+  },
+  "copper_helmet": {
+    "category": "items",
+    "summary": {
+      "ru": "Медный шлем — часть медной брони ESB, которая заряжается во время грозы.",
+      "en": "Copper Helmet is a piece of ESB copper armor that charges during thunderstorms."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из обычного медного шлема и одной погодной батарейки.",
+      "en": "Crafted at a Live Crafting Table from vanilla Copper Helmet and one Weather Battery."
+    },
+    "usage": {
+      "ru": "Даёт 2 ед. брони. Во время грозы надетая часть брони заряжается: защита повышается до 4, а твёрдость брони — до 1. После окончания грозы возвращается в обычное состояние. Полный заряженный комплект поддерживает электропроводимость на владельце.",
+      "en": "Provides 2 armor. While worn during a thunderstorm, it charges, providing 4 armor and 1 armor toughness. Returns to its regular state when the thunderstorm ends. A full charged set maintains conductivity on the wearer."
+    },
+    "durability": 121,
+    "armor": 2,
+    "toughness": 0,
+    "chargedArmor": 4,
+    "chargedToughness": 1,
+    "related": [
+      "weather_battery",
+      "copper_golem",
+      "live_crafting_table",
+      "copper_chestplate",
+      "copper_leggings",
+      "copper_boots",
+      "conductivity"
+    ]
+  },
+  "copper_chestplate": {
+    "category": "items",
+    "summary": {
+      "ru": "Медный нагрудник — часть медной брони ESB, которая заряжается во время грозы.",
+      "en": "Copper Chestplate is a piece of ESB copper armor that charges during thunderstorms."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из обычного медного нагрудника и одной погодной батарейки.",
+      "en": "Crafted at a Live Crafting Table from vanilla Copper Chestplate and one Weather Battery."
+    },
+    "usage": {
+      "ru": "Даёт 4 ед. брони. Во время грозы надетая часть брони заряжается: защита повышается до 6, а твёрдость брони — до 1. После окончания грозы возвращается в обычное состояние. Полный заряженный комплект поддерживает электропроводимость на владельце.",
+      "en": "Provides 4 armor. While worn during a thunderstorm, it charges, providing 6 armor and 1 armor toughness. Returns to its regular state when the thunderstorm ends. A full charged set maintains conductivity on the wearer."
+    },
+    "durability": 176,
+    "armor": 4,
+    "toughness": 0,
+    "chargedArmor": 6,
+    "chargedToughness": 1,
+    "related": [
+      "weather_battery",
+      "copper_golem",
+      "live_crafting_table",
+      "copper_helmet",
+      "copper_leggings",
+      "copper_boots",
+      "conductivity"
+    ]
+  },
+  "copper_leggings": {
+    "category": "items",
+    "summary": {
+      "ru": "Медные поножи — часть медной брони ESB, которая заряжается во время грозы.",
+      "en": "Copper Leggings is a piece of ESB copper armor that charges during thunderstorms."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из обычных медных поножей и одной погодной батарейки.",
+      "en": "Crafted at a Live Crafting Table from vanilla Copper Leggings and one Weather Battery."
+    },
+    "usage": {
+      "ru": "Даёт 3 ед. брони. Во время грозы надетая часть брони заряжается: защита повышается до 5, а твёрдость брони — до 1. После окончания грозы возвращается в обычное состояние. Полный заряженный комплект поддерживает электропроводимость на владельце.",
+      "en": "Provides 3 armor. While worn during a thunderstorm, it charges, providing 5 armor and 1 armor toughness. Returns to its regular state when the thunderstorm ends. A full charged set maintains conductivity on the wearer."
+    },
+    "durability": 165,
+    "armor": 3,
+    "toughness": 0,
+    "chargedArmor": 5,
+    "chargedToughness": 1,
+    "related": [
+      "weather_battery",
+      "copper_golem",
+      "live_crafting_table",
+      "copper_helmet",
+      "copper_chestplate",
+      "copper_boots",
+      "conductivity"
+    ]
+  },
+  "copper_boots": {
+    "category": "items",
+    "summary": {
+      "ru": "Медные ботинки — часть медной брони ESB, которая заряжается во время грозы.",
+      "en": "Copper Boots is a piece of ESB copper armor that charges during thunderstorms."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из обычных медных ботинок и одной погодной батарейки.",
+      "en": "Crafted at a Live Crafting Table from vanilla Copper Boots and one Weather Battery."
+    },
+    "usage": {
+      "ru": "Даёт 1 ед. брони. Во время грозы надетая часть брони заряжается: защита повышается до 3, а твёрдость брони — до 1. После окончания грозы возвращается в обычное состояние. Полный заряженный комплект поддерживает электропроводимость на владельце.",
+      "en": "Provides 1 armor. While worn during a thunderstorm, it charges, providing 3 armor and 1 armor toughness. Returns to its regular state when the thunderstorm ends. A full charged set maintains conductivity on the wearer."
+    },
+    "durability": 143,
+    "armor": 1,
+    "toughness": 0,
+    "chargedArmor": 3,
+    "chargedToughness": 1,
+    "related": [
+      "weather_battery",
+      "copper_golem",
+      "live_crafting_table",
+      "copper_helmet",
+      "copper_chestplate",
+      "copper_leggings",
+      "conductivity"
+    ]
+  },
+  "copper_arrow": {
+    "category": "items",
+    "summary": {
+      "ru": "Медная стрела — боеприпас, накладывающий электропроводимость.",
+      "en": "Copper Arrows are ammunition that applies conductivity."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке: один медный слиток, палка и перо дают 16 стрел. Расположите ингредиенты в одном столбце: слиток сверху, палка посередине, перо снизу.",
+      "en": "Crafted at a Live Crafting Table: one Copper Ingot, Stick and Feather produce 16 arrows. Place them in a single column, with the ingot above the stick and the feather below."
+    },
+    "usage": {
+      "ru": "При попадании накладывает электропроводимость на 5 секунд. Заряженный медный лук также придаёт выпущенным стрелам это свойство.",
+      "en": "Applies conductivity for 5 seconds on hit. A charged Copper Bow also gives its fired arrows this property."
+    },
+    "related": [
+      "copper_bow",
+      "live_crafting_table",
+      "conductivity"
+    ]
+  },
+  "golem_fist": {
+    "category": "items",
+    "summary": {
+      "ru": "Кулак голема — оружие ближнего боя, получаемое с грозового медного голема.",
+      "en": "Golem Fist is a melee weapon dropped by the thunderstorm Copper Golem."
+    },
+    "obtaining": {
+      "ru": "Выпадает с грозового медного голема: 1 штука с вероятностью 50%.",
+      "en": "The thunderstorm Copper Golem drops one with a 50% chance."
+    },
+    "usage": {
+      "ru": "В основной руке наносит 11 базового урона со скоростью атаки 2,2. Дальность атаки — 2,5 блока. Ремонтируется медными слитками. Во время грозы заряжается в любой руке. При использовании выпускает энергетический снаряд с базовым уроном 7,5, расходует 90 магического потенциала и 1 единицу прочности. Интервал между применениями — 1,75 секунды. После окончания грозы возвращается в обычное состояние; характеристики ближнего боя сохраняются. Энергетический снаряд накладывает электропроводимость на 15 секунд.",
+      "en": "Deals 11 base damage with an attack speed of 2.2 while held in the main hand. Attack reach is 2.5 blocks. Repaired with Copper Ingots. Charges in either hand during a thunderstorm. Using it launches an energy projectile with 7.5 base damage, consuming 90 magic potential and 1 durability. The use interval is 1.75 seconds. Returns to its regular state after the thunderstorm; melee stats remain unchanged. The energy projectile applies conductivity for 15 seconds."
+    },
+    "durability": 280,
+    "damage": 11,
+    "attackSpeed": 2.2,
+    "reach": 2.5,
+    "repair": {
+      "ru": "Медный слиток",
+      "en": "Copper Ingot"
+    },
+    "related": [
+      "copper_golem",
+      "copper_sword",
+      "storm_vane",
+      "grimoire",
+      "magic_potential",
+      "conductivity"
+    ],
+    "magicDamage": 7.5,
+    "magicCost": 90,
+    "useInterval": 1.75
+  },
+  "storm_vane": {
+    "category": "items",
+    "summary": {
+      "ru": "Грозовой флюгер — магический предмет для вызова грозы.",
+      "en": "Storm Vane is a magic item used to summon a thunderstorm."
+    },
+    "obtaining": {
+      "ru": "Выпадает с грозового медного голема: 1 штука с вероятностью 50%.",
+      "en": "The thunderstorm Copper Golem drops one with a 50% chance."
+    },
+    "usage": {
+      "ru": "Используйте флюгер, когда грозы нет, чтобы вызвать её. Для активации требуется не менее 750 магического потенциала. Гроза позволяет зарядить медное снаряжение. Ремонтируется медными слитками.",
+      "en": "Use the vane when there is no thunderstorm to summon one. Activation requires at least 750 magic potential. Thunderstorms allow copper equipment to charge. Repaired with Copper Ingots."
+    },
+    "durability": 25,
+    "repair": {
+      "ru": "Медный слиток",
+      "en": "Copper Ingot"
+    },
+    "related": [
+      "copper_golem",
+      "golem_fist",
+      "copper_sword",
+      "copper_bow",
+      "grimoire",
+      "magic_potential"
+    ]
+  },
+  "jelly_candy": {
+    "category": "items",
+    "summary": {
+      "ru": "Мармеладка — еда из желатина, доступная в 16 цветах.",
+      "en": "Jelly Candy is food made from Gelatin, available in 16 colors."
+    },
+    "obtaining": {
+      "ru": "Создаётся на живом верстаке из одного желатина, одного сахара и красителя соответствующего цвета. Получается 4 мармеладки; расположение ингредиентов не важно.",
+      "en": "Crafted at a Live Crafting Table using one Gelatin, one Sugar and one matching dye. Produces 4 candies; ingredient placement does not matter."
+    },
+    "usage": {
+      "ru": "Восстанавливает 1 единицу сытости (половину значка еды), не добавляет насыщения. Съедается за 0,6 секунды. Можно есть при полной сытости. Все цвета имеют одинаковые пищевые свойства.",
+      "en": "Restores 1 hunger point (half a food icon) and provides no saturation. Takes 0.6 seconds to eat and can be eaten at full hunger. All colors have the same food properties."
+    },
+    "nutrition": 1,
+    "saturation": 0,
+    "eatTime": 0.6,
+    "related": [
+      "gelatin",
+      "jellyfish",
+      "live_crafting_table"
+    ]
+  },
+  "grimoire": {
+    "category": "items",
+    "summary": {
+      "ru": "Гримуар — магическое оружие, вызывающее падающую ледяную глыбу.",
+      "en": "The Grimoire is a magic weapon that summons a falling ice chunk."
+    },
+    "obtaining": {
+      "ru": "Выпадает с ледолога: 1 штука с вероятностью 33%.",
+      "en": "An Iceologer drops one with a 33% chance."
+    },
+    "usage": {
+      "ru": "Используйте гримуар, направив взгляд на цель. Ледяная глыба падает сверху и наносит 6 единиц базового урона существам в радиусе 3 блоков. Применение расходует 95 магического потенциала и 1 единицу прочности. Интервал между применениями — 1,5 секунды. Ремонтируется бумагой.",
+      "en": "Use the Grimoire while looking at your target. The ice chunk falls from above and deals 6 base damage to creatures within 3 blocks. Each use consumes 95 magic potential and 1 durability. The use interval is 1.5 seconds. Repaired with Paper."
+    },
+    "durability": 230,
+    "spellDamage": 6,
+    "magicCost": 95,
+    "useInterval": 1.5,
+    "repair": {
+      "ru": "Бумага",
+      "en": "Paper"
+    },
+    "related": [
+      "iceologer",
+      "golem_fist",
+      "storm_vane",
+      "magic_potential"
+    ]
+  }
+}

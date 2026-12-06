@@ -1,0 +1,87 @@
+{
+  "iceologer_hut": {
+    "category": "structures",
+    "name": {
+      "ru": "Хижина ледолога",
+      "en": "Iceologer Hut"
+    },
+    "summary": {
+      "ru": "Хижина ледолога — небольшая постройка в снежных биомах, где можно встретить ледолога и найти ледяные материалы.",
+      "en": "The Iceologer Hut is a small building in snowy biomes where you can encounter an Iceologer and find icy materials."
+    },
+    "sections": [
+      {
+        "id": "generation",
+        "title": {
+          "ru": "Где найти",
+          "en": "Generation"
+        },
+        "text": {
+          "ru": "Появляется на поверхности в снежных равнинах, заснеженной тайге, на заснеженном пляже и в биоме ледяных пиков.",
+          "en": "Generates on the surface in Snowy Plains, Snowy Taiga, Snowy Beach and Ice Spikes biomes."
+        }
+      },
+      {
+        "id": "inside",
+        "title": {
+          "ru": "Содержимое",
+          "en": "Contents"
+        },
+        "text": {
+          "ru": "В хижине появляется ледолог. Внутри есть печь и бочка с добычей; в постройке также используется костёр.",
+          "en": "An Iceologer appears in the hut. It contains a furnace and a loot barrel; the building also includes a campfire."
+        }
+      },
+      {
+        "id": "loot",
+        "title": {
+          "ru": "Добыча из бочки",
+          "en": "Barrel loot"
+        },
+        "loot": [
+          {
+            "name": {
+              "ru": "Заледеневшая зловещая бутылочка",
+              "en": "Ominous Ice Bottle"
+            },
+            "min": 0,
+            "max": 6,
+            "dropChance": 0.71160888671875
+          },
+          {
+            "name": {
+              "ru": "Плотный лёд",
+              "en": "Packed Ice"
+            },
+            "min": 0,
+            "max": 48,
+            "dropChance": 0.71160888671875
+          },
+          {
+            "name": {
+              "ru": "Синий лёд",
+              "en": "Blue Ice"
+            },
+            "min": 0,
+            "max": 18,
+            "dropChance": 0.71160888671875
+          },
+          {
+            "name": {
+              "ru": "Лёд",
+              "en": "Ice"
+            },
+            "min": 0,
+            "max": 90,
+            "dropChance": 0.71160888671875
+          }
+        ]
+      }
+    ],
+    "related": [
+      "iceologer",
+      "ominous_ice_bottle",
+      "frostybeak"
+    ]
+  }
+}

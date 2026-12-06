@@ -1,0 +1,898 @@
+{
+  "cursed_sprout": {
+    "category": "items",
+    "name": {
+      "ru": "Проклятый росток",
+      "en": "Cursed Sprout"
+    },
+    "summary": {
+      "ru": "Проклятый росток — предмет для призыва Шелеста.",
+      "en": "The Cursed Sprout summons Rustling."
+    },
+    "obtaining": {
+      "ru": "Соедините комок смолы с открытой или закрытой глазалией на живом верстаке. Порядок ингредиентов не важен.",
+      "en": "Combine a Resin Clump with an Open or Closed Eyeblossom at a Live Crafting Table. The recipe is shapeless."
+    },
+    "usage": {
+      "ru": "Используйте на скрипцевине. Росток и блок скрипцевины расходуются. Днём появляется дневной Шелест, ночью — ночной. Вариант сохраняется на протяжении боя.",
+      "en": "Use it on a Creaking Heart. Both the sprout and the heart block are consumed. Daytime summons daytime Rustling; nighttime summons nighttime Rustling. The variant stays the same throughout the fight."
+    },
+    "related": [
+      "rustling",
+      "live_crafting_table"
+    ]
+  },
+  "amethyst_staff": {
+    "category": "items",
+    "name": {
+      "ru": "Аметистовый посох",
+      "en": "Amethyst Staff"
+    },
+    "summary": {
+      "ru": "Аметистовый посох — магическое оружие, расходующее магический потенциал.",
+      "en": "Amethyst Staff is a magic weapon that consumes magic potential."
+    },
+    "obtaining": {
+      "ru": "Изготавливается на живом верстаке по рецепту ниже.",
+      "en": "Crafted at a Live Crafting Table using the recipe below."
+    },
+    "usage": {
+      "ru": "Выпускает магический снаряд в направлении взгляда. Каждое применение расходует 1 единицу прочности. Запас магического потенциала и ожидание следующего применения общие с другим магическим оружием.",
+      "en": "Fires a magic projectile in the direction you are looking. Each use consumes 1 durability. Magic potential and the waiting interval are shared with other magic weapons."
+    },
+    "related": [
+      "magic_potential",
+      "live_crafting_table"
+    ],
+    "durability": 142,
+    "spellDamage": 4,
+    "magicCost": 80.0,
+    "useInterval": 1.25,
+    "repair": {
+      "ru": "Осколок аметиста",
+      "en": "Amethyst Shard"
+    }
+  },
+  "emerald_staff": {
+    "category": "items",
+    "name": {
+      "ru": "Изумрудный посох",
+      "en": "Emerald Staff"
+    },
+    "summary": {
+      "ru": "Изумрудный посох — магическое оружие, расходующее магический потенциал.",
+      "en": "Emerald Staff is a magic weapon that consumes magic potential."
+    },
+    "obtaining": {
+      "ru": "Изготавливается на живом верстаке по рецепту ниже.",
+      "en": "Crafted at a Live Crafting Table using the recipe below."
+    },
+    "usage": {
+      "ru": "Выпускает магический снаряд в направлении взгляда. Каждое применение расходует 1 единицу прочности. Запас магического потенциала и ожидание следующего применения общие с другим магическим оружием.",
+      "en": "Fires a magic projectile in the direction you are looking. Each use consumes 1 durability. Magic potential and the waiting interval are shared with other magic weapons."
+    },
+    "related": [
+      "magic_potential",
+      "live_crafting_table",
+      "icy_staff"
+    ],
+    "durability": 272,
+    "spellDamage": 5,
+    "magicCost": 88.0,
+    "useInterval": 0.95,
+    "repair": {
+      "ru": "Изумруд",
+      "en": "Emerald"
+    }
+  },
+  "diamond_staff": {
+    "category": "items",
+    "name": {
+      "ru": "Алмазный посох",
+      "en": "Diamond Staff"
+    },
+    "summary": {
+      "ru": "Алмазный посох — магическое оружие, расходующее магический потенциал.",
+      "en": "Diamond Staff is a magic weapon that consumes magic potential."
+    },
+    "obtaining": {
+      "ru": "Изготавливается на живом верстаке по рецепту ниже.",
+      "en": "Crafted at a Live Crafting Table using the recipe below."
+    },
+    "usage": {
+      "ru": "Выпускает магический снаряд в направлении взгляда. Каждое применение расходует 1 единицу прочности. Запас магического потенциала и ожидание следующего применения общие с другим магическим оружием.",
+      "en": "Fires a magic projectile in the direction you are looking. Each use consumes 1 durability. Magic potential and the waiting interval are shared with other magic weapons."
+    },
+    "related": [
+      "magic_potential",
+      "live_crafting_table"
+    ],
+    "durability": 1594,
+    "spellDamage": 6,
+    "magicCost": 93.0,
+    "useInterval": 0.7,
+    "repair": {
+      "ru": "Алмаз",
+      "en": "Diamond"
+    }
+  },
+  "icy_staff": {
+    "category": "items",
+    "name": {
+      "ru": "Ледяной посох",
+      "en": "Icy Staff"
+    },
+    "summary": {
+      "ru": "Ледяной посох — магическое оружие, расходующее магический потенциал.",
+      "en": "Icy Staff is a magic weapon that consumes magic potential."
+    },
+    "obtaining": {
+      "ru": "Соедините изумрудный посох и ледяной кристалл на живом верстаке. Рецепт без формы.",
+      "en": "Combine an Emerald Staff and an Ice Crystal at a Live Crafting Table. This is a shapeless recipe."
+    },
+    "usage": {
+      "ru": "Вызывает падающую сосульку над выбранной точкой. Каждое применение расходует 1 единицу прочности. Запас магического потенциала и ожидание следующего применения общие с другим магическим оружием.",
+      "en": "Summons a falling icicle above the targeted point. Each use consumes 1 durability. Magic potential and the waiting interval are shared with other magic weapons."
+    },
+    "related": [
+      "magic_potential",
+      "live_crafting_table",
+      "ice_crystal",
+      "emerald_staff"
+    ],
+    "durability": 408,
+    "spellDamage": 7.5,
+    "magicCost": 60.0,
+    "useInterval": 0.7,
+    "repair": {
+      "ru": "Синий лёд",
+      "en": "Blue Ice"
+    }
+  },
+  "injector": {
+    "category": "items",
+    "name": {
+      "ru": "Инъектор",
+      "en": "Injector"
+    },
+    "summary": {
+      "ru": "Инъектор — оружие для введения алхимических растворов.",
+      "en": "The Injector is a weapon used to inject alchemical solutions."
+    },
+    "obtaining": {
+      "ru": "Изготавливается на живом верстаке по рецепту ниже.",
+      "en": "Crafted at a Live Crafting Table using the recipe below."
+    },
+    "usage": {
+      "ru": "Поместите внутрь одну железную иглу и колбы с выбранным раствором через инвентарь, затем атакуйте цель. Успешная инъекция расходует одну колбу и 1 единицу прочности иглы; неудачная — 2 единицы прочности иглы. С пустой колбой можно получить кровь.",
+      "en": "Load one Iron Needle and vials of the chosen solution through your inventory, then attack a target. A successful injection consumes one vial and 1 needle durability; a failed injection consumes 2 needle durability. Empty Vials can be used to collect blood."
+    },
+    "related": [
+      "iron_needle",
+      "alchemy",
+      "empty_vial",
+      "mandibles"
+    ],
+    "attackSpeed": 1
+  },
+  "iron_needle": {
+    "category": "items",
+    "name": {
+      "ru": "Железная игла",
+      "en": "Iron Needle"
+    },
+    "summary": {
+      "ru": "Железная игла — сменная часть инъектора.",
+      "en": "The Iron Needle is a replaceable component for injectors."
+    },
+    "obtaining": {
+      "ru": "Изготавливается на живом верстаке по рецепту ниже.",
+      "en": "Crafted at a Live Crafting Table using the recipe below."
+    },
+    "usage": {
+      "ru": "Установите одну иглу в инъектор. Игла имеет 48 единиц прочности: успешная инъекция тратит 1, неудачная — 2. После износа иглу нужно заменить.",
+      "en": "Load one needle into an injector. It has 48 durability: a successful injection spends 1, a failed injection spends 2. Replace the needle when it wears out."
+    },
+    "related": [
+      "injector",
+      "alchemy"
+    ],
+    "durability": 48,
+    "needleDamage": 2
+  },
+  "empty_vial": {
+    "category": "items",
+    "name": {
+      "ru": "Колба",
+      "en": "Vial"
+    },
+    "summary": {
+      "ru": "Колба — основа алхимических растворов и ёмкость для забора крови.",
+      "en": "The Empty Vial is a container used to prepare alchemical solutions and collect blood."
+    },
+    "obtaining": {
+      "ru": "Два блока стекла дают 4 колбы на живом верстаке.",
+      "en": "Two Glass blocks produce 4 Empty Vials at a Live Crafting Table."
+    },
+    "usage": {
+      "ru": "Алхимический стол перерабатывает колбы партиями по 16. Пустую колбу также можно загрузить в инъектор с иглой: успешная инъекция в подходящее существо создаёт колбу крови.",
+      "en": "An Alchemy Table processes vials in batches of 16. An Empty Vial can also be loaded into an injector with a needle: a successful injection into an eligible creature produces a Blood Vial."
+    },
+    "related": [
+      "alchemy_table",
+      "alchemy",
+      "blood_vial",
+      "injector"
+    ],
+    "stackSize": 96
+  },
+  "poison_vial": {
+    "category": "items",
+    "name": {
+      "ru": "Колба яда",
+      "en": "Vial of Poison"
+    },
+    "summary": {
+      "ru": "Колба яда — алхимический боеприпас для инъекторов.",
+      "en": "Vial of Poison is alchemical ammunition for the injectors."
+    },
+    "obtaining": {
+      "ru": "Готовится на алхимическом столе партиями по 16 колб.",
+      "en": "Prepared at an Alchemy Table in batches of 16 vials."
+    },
+    "usage": {
+      "ru": "Загрузите колбы в инъектор с установленной иглой и атакуйте цель. Одна успешная инъекция расходует одну колбу и наносит 2 единицы алхимического урона. Эффекты: Отравление I — 10 с.",
+      "en": "Load the vials into an injector fitted with a needle and attack a target. Each successful injection consumes one vial and deals 2 alchemical damage. Effects: Poison I — 10 s."
+    },
+    "related": [
+      "alchemy_table",
+      "alchemy",
+      "injector",
+      "mandibles"
+    ],
+    "alchemyDamage": 2,
+    "effects": {
+      "ru": "Отравление I — 10 с",
+      "en": "Poison I — 10 s"
+    },
+    "stackSize": 96
+  },
+  "harm_vial": {
+    "category": "items",
+    "name": {
+      "ru": "Колба моментального урона",
+      "en": "Vial of Harming"
+    },
+    "summary": {
+      "ru": "Колба моментального урона — алхимический боеприпас для инъекторов.",
+      "en": "Vial of Harming is alchemical ammunition for the injectors."
+    },
+    "obtaining": {
+      "ru": "Готовится на алхимическом столе партиями по 16 колб.",
+      "en": "Prepared at an Alchemy Table in batches of 16 vials."
+    },
+    "usage": {
+      "ru": "Загрузите колбы в инъектор с установленной иглой и атакуйте цель. Одна успешная инъекция расходует одну колбу и наносит 6 единиц алхимического урона.",
+      "en": "Load the vials into an injector fitted with a needle and attack a target. Each successful injection consumes one vial and deals 6 alchemical damage."
+    },
+    "related": [
+      "alchemy_table",
+      "alchemy",
+      "injector",
+      "mandibles"
+    ],
+    "alchemyDamage": 6,
+    "effects": {
+      "ru": "Нет",
+      "en": "None"
+    },
+    "stackSize": 96
+  },
+  "slowness_vial": {
+    "category": "items",
+    "name": {
+      "ru": "Колба замедления",
+      "en": "Vial of Slowness"
+    },
+    "summary": {
+      "ru": "Колба замедления — алхимический боеприпас для инъекторов.",
+      "en": "Vial of Slowness is alchemical ammunition for the injectors."
+    },
+    "obtaining": {
+      "ru": "Готовится на алхимическом столе партиями по 16 колб.",
+      "en": "Prepared at an Alchemy Table in batches of 16 vials."
+    },
+    "usage": {
+      "ru": "Загрузите колбы в инъектор с установленной иглой и атакуйте цель. Одна успешная инъекция расходует одну колбу и наносит 4 единицы алхимического урона. Эффекты: Замедление I — 25 с.",
+      "en": "Load the vials into an injector fitted with a needle and attack a target. Each successful injection consumes one vial and deals 4 alchemical damage. Effects: Slowness I — 25 s."
+    },
+    "related": [
+      "alchemy_table",
+      "alchemy",
+      "injector",
+      "mandibles"
+    ],
+    "alchemyDamage": 4,
+    "effects": {
+      "ru": "Замедление I — 25 с",
+      "en": "Slowness I — 25 s"
+    },
+    "stackSize": 96
+  },
+  "weakness_vial": {
+    "category": "items",
+    "name": {
+      "ru": "Колба слабости",
+      "en": "Vial of Weakness"
+    },
+    "summary": {
+      "ru": "Колба слабости — алхимический боеприпас для инъекторов.",
+      "en": "Vial of Weakness is alchemical ammunition for the injectors."
+    },
+    "obtaining": {
+      "ru": "Готовится на алхимическом столе партиями по 16 колб.",
+      "en": "Prepared at an Alchemy Table in batches of 16 vials."
+    },
+    "usage": {
+      "ru": "Загрузите колбы в инъектор с установленной иглой и атакуйте цель. Одна успешная инъекция расходует одну колбу и наносит 4 единицы алхимического урона. Эффекты: Слабость I — 25 с.",
+      "en": "Load the vials into an injector fitted with a needle and attack a target. Each successful injection consumes one vial and deals 4 alchemical damage. Effects: Weakness I — 25 s."
+    },
+    "related": [
+      "alchemy_table",
+      "alchemy",
+      "injector",
+      "mandibles"
+    ],
+    "alchemyDamage": 4,
+    "effects": {
+      "ru": "Слабость I — 25 с",
+      "en": "Weakness I — 25 s"
+    },
+    "stackSize": 96
+  },
+  "debilitating_poison_vial": {
+    "category": "items",
+    "name": {
+      "ru": "Колба ослабляющего яда",
+      "en": "Vial of Debilitating Poison"
+    },
+    "summary": {
+      "ru": "Колба ослабляющего яда — алхимический боеприпас для инъекторов.",
+      "en": "Vial of Debilitating Poison is alchemical ammunition for the injectors."
+    },
+    "obtaining": {
+      "ru": "Готовится на алхимическом столе партиями по 16 колб.",
+      "en": "Prepared at an Alchemy Table in batches of 16 vials."
+    },
+    "usage": {
+      "ru": "Загрузите колбы в инъектор с установленной иглой и атакуйте цель. Одна успешная инъекция расходует одну колбу и наносит 3 единицы алхимического урона. Эффекты: Отравление I — 5 с; Слабость I — 10 с.",
+      "en": "Load the vials into an injector fitted with a needle and attack a target. Each successful injection consumes one vial and deals 3 alchemical damage. Effects: Poison I — 5 s; Weakness I — 10 s."
+    },
+    "related": [
+      "alchemy_table",
+      "alchemy",
+      "injector",
+      "mandibles"
+    ],
+    "alchemyDamage": 3,
+    "effects": {
+      "ru": "Отравление I — 5 с; Слабость I — 10 с",
+      "en": "Poison I — 5 s; Weakness I — 10 s"
+    },
+    "stackSize": 96
+  },
+  "sticky_poison_vial": {
+    "category": "items",
+    "name": {
+      "ru": "Колба липкого яда",
+      "en": "Vial of Sticky Poison"
+    },
+    "summary": {
+      "ru": "Колба липкого яда — алхимический боеприпас для инъекторов.",
+      "en": "Vial of Sticky Poison is alchemical ammunition for the injectors."
+    },
+    "obtaining": {
+      "ru": "Готовится на алхимическом столе партиями по 16 колб.",
+      "en": "Prepared at an Alchemy Table in batches of 16 vials."
+    },
+    "usage": {
+      "ru": "Загрузите колбы в инъектор с установленной иглой и атакуйте цель. Одна успешная инъекция расходует одну колбу и наносит 3 единицы алхимического урона. Эффекты: Отравление I — 5 с; Замедление I — 10 с.",
+      "en": "Load the vials into an injector fitted with a needle and attack a target. Each successful injection consumes one vial and deals 3 alchemical damage. Effects: Poison I — 5 s; Slowness I — 10 s."
+    },
+    "related": [
+      "alchemy_table",
+      "alchemy",
+      "injector",
+      "mandibles"
+    ],
+    "alchemyDamage": 3,
+    "effects": {
+      "ru": "Отравление I — 5 с; Замедление I — 10 с",
+      "en": "Poison I — 5 s; Slowness I — 10 s"
+    },
+    "stackSize": 96
+  },
+  "strong_poison_vial": {
+    "category": "items",
+    "name": {
+      "ru": "Колба сильного яда",
+      "en": "Vial of Strong Poison"
+    },
+    "summary": {
+      "ru": "Колба сильного яда — алхимический боеприпас для инъекторов.",
+      "en": "Vial of Strong Poison is alchemical ammunition for the injectors."
+    },
+    "obtaining": {
+      "ru": "Готовится на алхимическом столе партиями по 16 колб.",
+      "en": "Prepared at an Alchemy Table in batches of 16 vials."
+    },
+    "usage": {
+      "ru": "Загрузите колбы в инъектор с установленной иглой и атакуйте цель. Одна успешная инъекция расходует одну колбу и наносит 2 единицы алхимического урона. Эффекты: Отравление I — 5 с; Замедление I — 10 с; Слабость I — 10 с.",
+      "en": "Load the vials into an injector fitted with a needle and attack a target. Each successful injection consumes one vial and deals 2 alchemical damage. Effects: Poison I — 5 s; Slowness I — 10 s; Weakness I — 10 s."
+    },
+    "related": [
+      "alchemy_table",
+      "alchemy",
+      "injector",
+      "mandibles"
+    ],
+    "alchemyDamage": 2,
+    "effects": {
+      "ru": "Отравление I — 5 с; Замедление I — 10 с; Слабость I — 10 с",
+      "en": "Poison I — 5 s; Slowness I — 10 s; Weakness I — 10 s"
+    },
+    "stackSize": 96
+  },
+  "blood_vial": {
+    "category": "items",
+    "name": {
+      "ru": "Колба крови",
+      "en": "Vial of Blood"
+    },
+    "summary": {
+      "ru": "Колба крови — кровь, собранная с существа при помощи инъектора.",
+      "en": "The Blood Vial contains blood collected from a creature using an injector."
+    },
+    "obtaining": {
+      "ru": "Загрузите пустую колбу и железную иглу в инъектор и выполните успешную инъекцию. Колба крови появляется возле цели. Кровь нельзя получить со скелетов, зимогоров, болотников, визер-скелетов, лошадей-скелетов, Парчедов и костоклювов.",
+      "en": "Load an Empty Vial and an Iron Needle into an injector and perform a successful injection. The Blood Vial drops near the target. Skeletons, Strays, Bogged, Wither Skeletons, Skeleton Horses, Parched and Bonebeaks do not yield blood."
+    },
+    "usage": {
+      "ru": "В этой версии применения нет.",
+      "en": "It has no use in this version."
+    },
+    "related": [
+      "empty_vial",
+      "injector",
+      "mandibles",
+      "alchemy"
+    ],
+    "stackSize": 96
+  },
+  "resin_catalyst": {
+    "category": "items",
+    "name": {
+      "ru": "Смоляной катализатор",
+      "en": "Resin Catalyst"
+    },
+    "summary": {
+      "ru": "Смоляной катализатор — алхимический материал, получаемый за победу над Шелестом.",
+      "en": "The Resin Catalyst is an alchemical material dropped by Rustling."
+    },
+    "obtaining": {
+      "ru": "Дневной Шелест оставляет 9–18 штук, ночной — 18–36. Катализатор выпадает при каждой победе.",
+      "en": "Daytime Rustling drops 9–18; nighttime Rustling drops 18–36. Catalysts drop on every victory."
+    },
+    "usage": {
+      "ru": "Используется на алхимическом столе для колб яда и трёх комбинированных ядов. На партию из 16 колб нужен 1 катализатор.",
+      "en": "Used at an Alchemy Table for Poison Vials and three combined poisons. A batch of 16 vials needs 1 catalyst."
+    },
+    "related": [
+      "rustling",
+      "alchemy_table",
+      "poison_vial",
+      "debilitating_poison_vial",
+      "sticky_poison_vial",
+      "strong_poison_vial"
+    ]
+  },
+  "rustling_mask": {
+    "category": "items",
+    "name": {
+      "ru": "Маска шелеста",
+      "en": "Rustling's Mask"
+    },
+    "summary": {
+      "ru": "Маска шелеста — шлем с защитой и усилением при низком здоровье.",
+      "en": "The Rustling Mask is a helmet that provides protection and a low-health buff."
+    },
+    "obtaining": {
+      "ru": "Выпадает с дневного Шелеста: 1 штука, шанс 50%. Вместо этого предмета может выпасть другая награда.",
+      "en": "Dropped by daytime Rustling: 1 item, 50% chance. The alternative reward is mutually exclusive."
+    },
+    "usage": {
+      "ru": "При здоровье не выше 25% от максимума даёт Скорость I и Силу I на 15 секунд. Для повторного срабатывания сначала восстановите здоровье выше 25%.",
+      "en": "At 25% health or less, grants Speed I and Strength I for 15 seconds. Recover above 25% health before it can trigger again."
+    },
+    "related": [
+      "rustling",
+      "mandibles"
+    ],
+    "armor": 4,
+    "toughness": 3,
+    "durability": 495,
+    "repair": {
+      "ru": "Закрытая глазалия",
+      "en": "Closed Eyeblossom"
+    }
+  },
+  "giant_eyeblossom": {
+    "category": "items",
+    "name": {
+      "ru": "Гигантская глазалия",
+      "en": "Giant Eyeblossom"
+    },
+    "summary": {
+      "ru": "Гигантская глазалия — головной убор, усиливающий магический потенциал.",
+      "en": "The Giant Eyeblossom is headgear that enhances magic potential."
+    },
+    "obtaining": {
+      "ru": "Выпадает с ночного Шелеста: 1 штука, шанс 50%. Вместо этого предмета может выпасть другая награда.",
+      "en": "Dropped by nighttime Rustling: 1 item, 50% chance. The alternative reward is mutually exclusive."
+    },
+    "usage": {
+      "ru": "При ношении даёт 2 единицы брони и увеличивает максимальный магический потенциал на 200. Ночью дополнительно ускоряет восстановление на 30 единиц в секунду.",
+      "en": "When worn, provides 2 armor and increases maximum magic potential by 200. At night, also increases regeneration by 30 per second."
+    },
+    "related": [
+      "rustling",
+      "magic_potential",
+      "pale_bow"
+    ],
+    "armor": 2,
+    "durability": 330,
+    "repair": {
+      "ru": "Открытая глазалия",
+      "en": "Open Eyeblossom"
+    },
+    "magicCapacityBonus": 200,
+    "nightRegenBonus": 30
+  },
+  "pale_bow": {
+    "category": "items",
+    "name": {
+      "ru": "Бледный лук",
+      "en": "Pale Bow"
+    },
+    "summary": {
+      "ru": "Бледный лук — лук, превращающий выпущенные стрелы в смоляные.",
+      "en": "The Pale Bow turns fired arrows into resin arrows."
+    },
+    "obtaining": {
+      "ru": "Выпадает с ночного Шелеста: 1 штука, шанс 50%. Вместо этого предмета может выпасть другая награда.",
+      "en": "Dropped by nighttime Rustling: 1 item, 50% chance. The alternative reward is mutually exclusive."
+    },
+    "usage": {
+      "ru": "Коэффициент урона стрел — 2,6. Смоляные стрелы накладывают Отравление II на 15 секунд. Для стрельбы используются стрелы из инвентаря.",
+      "en": "Its arrow damage coefficient is 2.6. Resin arrows apply Poison II for 15 seconds. Firing uses arrows from your inventory."
+    },
+    "related": [
+      "rustling",
+      "giant_eyeblossom"
+    ],
+    "durability": 1248,
+    "arrowCoefficient": 2.6,
+    "repair": {
+      "ru": "Бревно бледного дуба",
+      "en": "Pale Oak Log"
+    }
+  },
+  "mandibles": {
+    "category": "items",
+    "name": {
+      "ru": "Жвала",
+      "en": "Mandibles"
+    },
+    "summary": {
+      "ru": "Жвала — оружие Шелеста, сочетающее инъекции с размашистой атакой.",
+      "en": "Mandibles are Rustling’s weapon, combining injections with a sweeping attack."
+    },
+    "obtaining": {
+      "ru": "Выпадает с дневного Шелеста: 1 штука, шанс 50%. Вместо этого предмета может выпасть другая награда.",
+      "en": "Dropped by daytime Rustling: 1 item, 50% chance. The alternative reward is mutually exclusive."
+    },
+    "usage": {
+      "ru": "Это разновидность инъектора: загрузите одну иглу и колбы, затем атакуйте цель. Дополнительное применение создаёт два взмаха перед владельцем: каждый наносит 1 единицу урона существам в области удара.",
+      "en": "This weapon is a type of injector: load one needle and vials, then attack a target. Using the weapon also creates two sweeps in front of the wielder, each dealing 1 damage to creatures in its area."
+    },
+    "related": [
+      "rustling",
+      "injector",
+      "iron_needle",
+      "alchemy"
+    ],
+    "attackSpeed": 0.85,
+    "sweepDamage": 1
+  },
+  "rustling": {
+    "category": "bosses",
+    "name": {
+      "ru": "Шелест",
+      "en": "Rustling"
+    },
+    "health": 300,
+    "summary": {
+      "ru": "Шелест — босс с дневным и ночным вариантами. Время призыва определяет его характеристики, атаки и добычу.",
+      "en": "Rustling is a boss with daytime and nighttime variants. Summoning time determines its stats, attacks and drops."
+    },
+    "spawn": {
+      "ru": "Используйте проклятый росток на скрипцевине. Росток и скрипцевина расходуются. При призыве днём появляется дневной вариант, ночью — ночной. Смена времени суток во время боя не меняет вариант.",
+      "en": "Use a Cursed Sprout on a Creaking Heart. Both are consumed. Summoning during the day produces the daytime variant; summoning at night produces the nighttime variant. Changing time of day during the fight does not change the variant."
+    },
+    "behavior": {
+      "ru": "Дневной Шелест кусает, создаёт ударные волны и выпускает прыгающий смоляной шар. Ночной Шелест быстрее, сильнее бьёт в ближнем бою, прыгает и обстреливает цель смолой.",
+      "en": "Daytime Rustling bites, creates shock waves and launches a bouncing resin ball. Nighttime Rustling is faster, hits harder in melee, jumps and fires resin at its target."
+    },
+    "forms": [
+      {
+        "id": "day",
+        "name": {
+          "ru": "Дневной Шелест",
+          "en": "Daytime Rustling"
+        },
+        "health": 300,
+        "armor": 15,
+        "movementSpeed": 0.215,
+        "knockbackResistance": 0.4,
+        "text": {
+          "ru": "Вторая фаза начинается при 225 здоровья, третья — при 100. В третьей фазе получает Скорость I. Укус состоит из двух отдельных ударов по 10. Смоляной шар отскакивает и создаёт ударные волны; обычный существует 6 секунд, длительный — 11 секунд.",
+          "en": "Phase two begins at 225 health, phase three at 100. Phase three grants Speed I. A bite consists of two separate 10-damage hits. The resin ball bounces and creates shock waves; the regular version lasts 6 seconds and the long version 11 seconds."
+        },
+        "attacks": [
+          {
+            "name": {
+              "ru": "Ближний бой",
+              "en": "Melee"
+            },
+            "rawDamage": 5
+          },
+          {
+            "name": {
+              "ru": "Укус, один удар",
+              "en": "Bite, per hit"
+            },
+            "rawDamage": 10
+          },
+          {
+            "name": {
+              "ru": "Ударная волна, до 1 блока",
+              "en": "Shock wave, within 1 block"
+            },
+            "rawDamage": 15
+          },
+          {
+            "name": {
+              "ru": "Ударная волна, до 2 блоков",
+              "en": "Shock wave, within 2 blocks"
+            },
+            "rawDamage": 7.5
+          },
+          {
+            "name": {
+              "ru": "Ударная волна, до 3 блоков",
+              "en": "Shock wave, within 3 blocks"
+            },
+            "rawDamage": 4
+          }
+        ],
+        "loot": [
+          {
+            "id": "resin_catalyst",
+            "name": {
+              "ru": "Смоляной катализатор",
+              "en": "Resin Catalyst"
+            },
+            "min": 9,
+            "max": 18,
+            "dropChance": 1
+          },
+          {
+            "id": "rustling_mask",
+            "name": {
+              "ru": "Маска шелеста",
+              "en": "Rustling's Mask"
+            },
+            "min": 1,
+            "max": 1,
+            "dropChance": 0.5
+          },
+          {
+            "id": "mandibles",
+            "name": {
+              "ru": "Жвала",
+              "en": "Mandibles"
+            },
+            "min": 1,
+            "max": 1,
+            "dropChance": 0.5
+          }
+        ]
+      },
+      {
+        "id": "night",
+        "name": {
+          "ru": "Ночной Шелест",
+          "en": "Nighttime Rustling"
+        },
+        "health": 250,
+        "armor": 5,
+        "movementSpeed": 0.315,
+        "knockbackResistance": 0.2,
+        "text": {
+          "ru": "Вторая фаза начинается при 100 здоровья. Использует прыжки и залпы смоляных снарядов, включая продолжительный обстрел. Смоляной снаряд дополнительно накладывает Отравление II на 15 секунд.",
+          "en": "Phase two begins at 100 health. Uses jumps and volleys of resin projectiles, including a prolonged barrage. Resin projectiles also apply Poison II for 15 seconds."
+        },
+        "attacks": [
+          {
+            "name": {
+              "ru": "Ближний бой",
+              "en": "Melee"
+            },
+            "rawDamage": 12
+          },
+          {
+            "name": {
+              "ru": "Смоляной снаряд",
+              "en": "Resin projectile"
+            },
+            "rawDamage": 4
+          }
+        ],
+        "loot": [
+          {
+            "id": "resin_catalyst",
+            "name": {
+              "ru": "Смоляной катализатор",
+              "en": "Resin Catalyst"
+            },
+            "min": 18,
+            "max": 36,
+            "dropChance": 1
+          },
+          {
+            "id": "giant_eyeblossom",
+            "name": {
+              "ru": "Гигантская глазалия",
+              "en": "Giant Eyeblossom"
+            },
+            "min": 1,
+            "max": 1,
+            "dropChance": 0.5
+          },
+          {
+            "id": "pale_bow",
+            "name": {
+              "ru": "Бледный лук",
+              "en": "Pale Bow"
+            },
+            "min": 1,
+            "max": 1,
+            "dropChance": 0.5
+          }
+        ]
+      }
+    ],
+    "related": [
+      "cursed_sprout",
+      "resin_catalyst",
+      "rustling_mask",
+      "mandibles",
+      "giant_eyeblossom",
+      "pale_bow"
+    ]
+  },
+  "alchemy_table": {
+    "name": {
+      "ru": "Алхимический стол",
+      "en": "Alchemy Table"
+    },
+    "summary": {
+      "ru": "Алхимический стол — рабочая станция для приготовления колб с растворами.",
+      "en": "The Alchemy Table is a workstation for preparing vials of alchemical solutions."
+    },
+    "obtaining": {
+      "ru": "Изготавливается на живом верстаке из четырёх одинаковых досок и двух пустых колб. Доступные варианты досок приведены в рецептах.",
+      "en": "Crafted at a Live Crafting Table from four matching planks and two Empty Vials. The supported plank variants are shown in the recipes."
+    },
+    "usage": {
+      "ru": "Установите стол и откройте его. Поместите реагенты в четыре ячейки слева, а 16 колб нужного вида — в ячейку колб. Заберите 16 готовых колб из ячейки результата. На одну партию расходуется по одному предмету каждого реагента; их порядок не важен.",
+      "en": "Place and open the table. Put reagents in the four slots on the left and 16 vials of the required type in the vial slot. Take 16 finished vials from the output slot. Each batch consumes one of each reagent; their order does not matter."
+    },
+    "related": [
+      "alchemy",
+      "empty_vial",
+      "resin_catalyst",
+      "live_crafting_table"
+    ]
+  },
+  "alchemy": {
+    "category": "mechanics",
+    "name": {
+      "ru": "Алхимия и инъекторы",
+      "en": "Alchemy and Injectors"
+    },
+    "icon": "injector",
+    "summary": {
+      "ru": "Алхимия позволяет готовить боевые растворы и вводить их существам с помощью инъекторов.",
+      "en": "Alchemy lets you prepare combat solutions and inject them into creatures using injectors."
+    },
+    "sections": [
+      {
+        "id": "preparing",
+        "title": {
+          "ru": "Приготовление растворов",
+          "en": "Preparing solutions"
+        },
+        "text": {
+          "ru": "Сначала создайте колбы и алхимический стол на живом верстаке. Стол готовит 16 колб за раз из 16 исходных колб и реагентов. Порядок реагентов в четырёх ячейках не важен.",
+          "en": "First craft Empty Vials and an Alchemy Table at a Live Crafting Table. The table prepares 16 vials at a time from 16 input vials and reagents. Reagent order in the four slots does not matter."
+        }
+      },
+      {
+        "id": "loading",
+        "title": {
+          "ru": "Зарядка и применение",
+          "en": "Loading and use"
+        },
+        "text": {
+          "ru": "Через инвентарь поместите внутрь инъектора ровно одну иглу и колбы. Атакуйте существо: успешная инъекция тратит одну колбу и 1 прочность иглы. Неудачная инъекция расходует 2 прочности иглы. Изношенную иглу замените новой.",
+          "en": "Use your inventory to load exactly one needle and vials into an injector. Attack a creature: a successful injection spends one vial and 1 needle durability. A failed injection spends 2 needle durability. Replace a worn-out needle."
+        }
+      },
+      {
+        "id": "solutions",
+        "title": {
+          "ru": "Растворы",
+          "en": "Solutions"
+        },
+        "effectItems": [
+          "poison_vial",
+          "harm_vial",
+          "slowness_vial",
+          "weakness_vial",
+          "debilitating_poison_vial",
+          "sticky_poison_vial",
+          "strong_poison_vial"
+        ]
+      },
+      {
+        "id": "blood",
+        "title": {
+          "ru": "Забор крови",
+          "en": "Collecting blood"
+        },
+        "text": {
+          "ru": "Используйте инъектор с иглой и пустой колбой. При успешной инъекции в подходящее существо возле него появится колба крови. Применения у крови пока нет.",
+          "en": "Use an injector fitted with a needle and an Empty Vial. A successful injection into an eligible creature drops a Blood Vial nearby. Blood currently has no use."
+        }
+      },
+      {
+        "id": "alchemy-recipes",
+        "title": {
+          "ru": "Рецепты растворов",
+          "en": "Solution recipes"
+        },
+        "recipeStation": "alchemy_table"
+      }
+    ],
+    "related": [
+      "alchemy_table",
+      "injector",
+      "mandibles",
+      "iron_needle",
+      "empty_vial",
+      "blood_vial",
+      "resin_catalyst"
+    ]
+  }
+}

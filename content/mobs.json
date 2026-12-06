@@ -1,0 +1,252 @@
+{
+  "taiga_sapling": {
+    "category": "mobs",
+    "summary": {
+      "ru": "Саженец тайги — небольшое живое еловое деревце, обитающее в тайге.",
+      "en": "The Taiga Sapling is a small living spruce creature found in taiga biomes."
+    },
+    "spawn": {
+      "ru": "Встречается в таёжных биомах.",
+      "en": "Found in taiga biomes."
+    },
+    "behavior": {
+      "ru": "Источник живых еловых брёвен. Они нужны для создания живого верстака и получения живых еловых досок.",
+      "en": "A source of Live Spruce Logs, which are used to create the Live Crafting Table and make Live Spruce Planks."
+    },
+    "drops": [
+      {
+        "ru": "Живое еловое бревно",
+        "en": "Live Spruce Log"
+      },
+      {
+        "ru": "Палки",
+        "en": "Sticks"
+      }
+    ],
+    "related": [
+      "live_spruce_log",
+      "live_crafting_table"
+    ],
+    "health": 10,
+    "attacks": [
+      {
+        "name": {
+          "ru": "Ближний бой",
+          "en": "Melee"
+        },
+        "rawDamage": 3
+      }
+    ],
+    "loot": [
+      {
+        "name": {
+          "ru": "Живое еловое бревно",
+          "en": "Live Spruce Log"
+        },
+        "min": 1,
+        "max": 1,
+        "poolChance": 1,
+        "looting": true
+      },
+      {
+        "name": {
+          "ru": "Палка",
+          "en": "Stick"
+        },
+        "min": 0,
+        "max": 3,
+        "poolChance": 1,
+        "looting": true
+      }
+    ]
+  },
+  "jellyfish": {
+    "category": "mobs",
+    "summary": {
+      "ru": "Медуза — водное существо, обитающее в океанах.",
+      "en": "The Jellyfish is an aquatic creature found in oceans."
+    },
+    "spawn": {
+      "ru": "Встречается в океанских биомах.",
+      "en": "Found in ocean biomes."
+    },
+    "behavior": {
+      "ru": "Медузу можно поймать в ведро и затем выпустить обратно в воду. С неё можно получить желатин.",
+      "en": "A Jellyfish can be caught in a bucket and released back into water. It can drop Gelatin."
+    },
+    "drops": [
+      {
+        "ru": "Желатин",
+        "en": "Gelatin"
+      }
+    ],
+    "related": [],
+    "health": 3,
+    "attacks": [
+      {
+        "name": {
+          "ru": "Не атакует",
+          "en": "Does not attack"
+        },
+        "rawDamage": 0
+      }
+    ],
+    "loot": [
+      {
+        "name": {
+          "ru": "Желатин",
+          "en": "Gelatin"
+        },
+        "min": 0,
+        "max": 1,
+        "poolChance": 1,
+        "looting": true
+      }
+    ]
+  },
+  "bonebeak": {
+    "category": "mobs",
+    "summary": {
+      "ru": "Костоклюв — небольшая скелетная птица, встречающаяся в снежных биомах.",
+      "en": "Bonebeak is a small skeletal bird found in snowy biomes."
+    },
+    "spawn": {
+      "ru": "Появляется в снежных биомах, подходящих для снежных деревень.",
+      "en": "Spawns in snowy biomes that support snowy villages."
+    },
+    "behavior": {
+      "ru": "Атакует рывками. Днём под открытым небом получает урон, если нет дождя и он не находится в воде. Применение заледеневшей зловещей бутылочки превращает костоклюва в босса Знобоклюва.",
+      "en": "Attacks with dashes. It takes damage during the day under an open sky when it is not raining and it is not in water. Using an Ominous Ice Bottle transforms Bonebeak into the Frostybeak boss."
+    },
+    "drops": [
+      {
+        "ru": "Кости",
+        "en": "Bones"
+      },
+      {
+        "ru": "Костная мука",
+        "en": "Bone Meal"
+      }
+    ],
+    "related": [
+      "iceologer",
+      "frostybeak"
+    ],
+    "health": 8,
+    "attacks": [
+      {
+        "name": {
+          "ru": "Ближний бой",
+          "en": "Melee"
+        },
+        "rawDamage": 4
+      },
+      {
+        "name": {
+          "ru": "Рывок",
+          "en": "Dash"
+        },
+        "rawDamage": 5
+      }
+    ],
+    "loot": [
+      {
+        "name": {
+          "ru": "Кость",
+          "en": "Bone"
+        },
+        "min": 1,
+        "max": 1,
+        "poolChance": 1,
+        "looting": true
+      },
+      {
+        "name": {
+          "ru": "Костная мука",
+          "en": "Bone Meal"
+        },
+        "min": 0,
+        "max": 1,
+        "poolChance": 1,
+        "looting": true
+      }
+    ],
+    "combatNote": {
+      "ru": "Обычный удар и рывок — разные атаки. Их значения не следует складывать: итог зависит от того, какая атака попала, и от времени неуязвимости после предыдущего урона.",
+      "en": "Melee and dash are separate attacks. Do not add their damage together: the result depends on which attack lands and on the invulnerability period after prior damage."
+    }
+  },
+  "iceologer": {
+    "category": "mobs",
+    "summary": {
+      "ru": "Ледолог — противник, использующий ледяные атаки.",
+      "en": "The Iceologer is an enemy that uses ice attacks."
+    },
+    "spawn": {
+      "ru": "Встречается в снежных биомах, подходящих для снежных деревень.",
+      "en": "Found in snowy biomes that support snowy villages."
+    },
+    "behavior": {
+      "ru": "Атакует ледяными глыбами. Выпадающая с него заледеневшая зловещая бутылочка используется на костоклюве для призыва Знобоклюва.",
+      "en": "Attacks with chunks of ice. Its Ominous Ice Bottle drop can be used on Bonebeak to summon Frostybeak."
+    },
+    "drops": [
+      {
+        "ru": "Заледеневшая зловещая бутылочка",
+        "en": "Ominous Ice Bottle"
+      },
+      {
+        "ru": "Гримуар — дополнительная добыча",
+        "en": "Grimoire — additional possible drop"
+      }
+    ],
+    "related": [
+      "bonebeak",
+      "frostybeak",
+      "iceologer_hut"
+    ],
+    "health": 24,
+    "attacks": [
+      {
+        "name": {
+          "ru": "Ледяная глыба",
+          "en": "Ice chunk"
+        },
+        "rawDamage": 6
+      },
+      {
+        "name": {
+          "ru": "Ближний бой",
+          "en": "Melee"
+        },
+        "rawDamage": 0
+      }
+    ],
+    "loot": [
+      {
+        "name": {
+          "ru": "Заледеневшая зловещая бутылочка",
+          "en": "Ominous Ice Bottle"
+        },
+        "min": 1,
+        "max": 1,
+        "poolChance": 1,
+        "looting": true
+      },
+      {
+        "name": {
+          "ru": "Гримуар",
+          "en": "Grimoire"
+        },
+        "min": 1,
+        "max": 1,
+        "poolChance": 0.33,
+        "looting": true
+      }
+    ],
+    "combatNote": {
+      "ru": "Ледяная глыба наносит 6 единиц урона существам в радиусе 3 блоков. Отдельной атаки ближнего боя нет.",
+      "en": "An ice chunk deals 6 damage to creatures within 3 blocks. There is no separate melee attack."
+    }
+  }
+}
