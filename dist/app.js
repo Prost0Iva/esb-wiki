@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s), db=window.ESB;
-let lang='ru';try{lang=localStorage.getItem('esb-lang')||'ru'}catch{}if(!['ru','en'].includes(lang))lang='ru';
+let lang='en';try{lang=localStorage.getItem('esb-lang')||'en'}catch{}if(!['ru','en'].includes(lang))lang='en';
 const t=(ru,en)=>lang==='ru'?ru:en;
 const categories=[['items','Предметы','Items','◇','Материалы, оружие и инструменты','Materials, weapons and tools'],['blocks','Блоки','Blocks','▧','Строительство и рабочие станции','Building and crafting stations'],['mobs','Мобы','Mobs','♧','Обитатели мира','Creatures of the world'],['bosses','Боссы','Bosses','♜','Испытания и прогрессия','Challenges and progression'],['structures','Структуры','Structures','⌂','Места для исследования','Places to explore'],['mechanics','Механики','Mechanics','⚙','Как устроен игровой мир','How the game works']];
 const name=id=>db.items[id]?.name[lang]||id;
